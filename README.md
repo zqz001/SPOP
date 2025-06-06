@@ -19,6 +19,6 @@ Contact
 
 For inquiries or collaboration, please contact:
 
-Lead Author: Your Name (zhouqingze22@mails.ucas.ac.cn)
+Lead Author: Zhou Qingze (zhouqingze22@mails.ucas.ac.cn)
 
 Thank you for your interest. Stay tuned for updates!
